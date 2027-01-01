@@ -15,7 +15,7 @@
 		"build": "ui5 build --clean-dest --dest ./dist"
 	},
 	"devDependencies": {
-		"@openui5/ts-types": "^1.154.0",
+		"@openui5/ts-types": "^1.154.1",
 		"@ui5/cli": "^4.1.0",
 		"eslint": "^10.16.0",
 		"globals": "^17.15.0",
