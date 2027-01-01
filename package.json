@@ -18,7 +18,7 @@
 		"@openui5/ts-types": "^1.154.0",
 		"@ui5/cli": "^4.1.0",
 		"eslint": "^10.16.0",
-		"globals": "^17.15.0",
+		"globals": "^17.15.1",
 		"ui5-middleware-livereload": "^3.4.0"
 	}
 }
